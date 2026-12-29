@@ -19,8 +19,8 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
+  name: "My cutupiee",        // her name, the way you'd write it in a sentence
+  nickname: "My Lal Mirchi",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
@@ -96,8 +96,8 @@ a piece of happiness to you
 I made all this...
 as a birthday present to you
 
-I'm glad we met on zzz
-thanks for the friendship we made
+I'm glad we met out of nowehere
+thanks for the friendship/Relation we made
 thanks for everything
 
 I wish you all the best
@@ -124,7 +124,7 @@ and
 this year will be better
 and I hope
 you'll find...
-happiness along the way
+success and happiness along the way
 
 keep your spirit up
 enjoy every single moment...
