@@ -53,6 +53,9 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo4.jpg", caption: "" },
+    { src: "assets/images/photo5.jpg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
