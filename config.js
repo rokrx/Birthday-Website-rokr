@@ -19,7 +19,7 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "My cutupiee",        // her name, the way you'd write it in a sentence
+  name: "Yuvika Ji",        // her name, the way you'd write it in a sentence
   nickname: "My Lal Mirchi",      // what you call her. "" = use her name instead
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
@@ -32,7 +32,7 @@ window.BDAY_CONFIG = {
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2026-12-30",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
+  age: 21,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 5,            // how many plain candles when age is null (1 to 9)
 
@@ -78,6 +78,10 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
+Hello My CA, Kathak Master
+Healer, Irritater (hehe), Calmer and 
+My pyari si choti si doll
+
 Today is...
 as beautiful as other days
 
@@ -102,6 +106,9 @@ as a birthday present to you
 I'm glad we met out of nowehere
 thanks for the friendship/Relation we made
 thanks for everything
+
+You as a partner, AS A LIFE PARTNER
+Is really a blessing to me
 
 I wish you all the best
 May your life be at ease
