@@ -139,7 +139,7 @@ a very happy birthday babyy ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  googleAnalyticsId: "",   // "" = no tracking script is loaded at all
 
   /* ---------- 9. Every word on the screen ---------------------------------- */
   // Reword or translate anything below. Words in {curly braces} are filled in
